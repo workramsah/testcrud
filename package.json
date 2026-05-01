@@ -1,0 +1,21 @@
+{
+  "name": "learn2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "dotenv": "^16.6.1",
+    "ejs": "^5.0.2",
+    "express": "^5.2.1",
+    "prisma": "^5.22.0",
+    "uninstall": "^0.0.0"
+  }
+}
